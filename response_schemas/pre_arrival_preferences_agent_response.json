@@ -1,0 +1,36 @@
+{
+  "agent_name": "Pre-Arrival Preferences Agent",
+  "agent_id": "699437c280bf7d6ada1c8fe7",
+  "description": "Processes guest pre-arrival preference submissions (room setup, dietary needs, special occasions, arrival details), validates completeness, generates a personalized confirmation summary, and flags actionable items for hotel staff",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "guest_name": "string",
+    "confirmation_summary": "string",
+    "staff_actions": [
+      {
+        "category": "string",
+        "action": "string",
+        "priority": "string",
+        "notes": "string"
+      }
+    ],
+    "special_notes": "string",
+    "occasion_suggestions": "string"
+  },
+  "example_response": {
+    "guest_name": "The guest's name",
+    "confirmation_summary": "Personalized confirmation message for the guest",
+    "staff_actions": [
+      {
+        "category": "Room Setup/F&B/Special Arrangements/Transport",
+        "action": "Specific action to take",
+        "priority": "high/medium/low",
+        "notes": "Additional notes"
+      }
+    ],
+    "special_notes": "Any special flags or attention items",
+    "occasion_suggestions": "Suggested complementary services for special occasions"
+  }
+}

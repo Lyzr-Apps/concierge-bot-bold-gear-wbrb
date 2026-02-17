@@ -1,0 +1,26 @@
+{
+  "agents": {
+    "pre_arrival_agent": {
+      "agent_id": "699437c280bf7d6ada1c8fe7",
+      "name": "Pre-Arrival Preferences Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "in_stay_agent": {
+      "agent_id": "699437aa5933318048407f26",
+      "name": "In-Stay Concierge Agent",
+      "provider": "google",
+      "model": "gemini-2.5-pro"
+    },
+    "request_manager_agent": {
+      "agent_id": "699437aa80bf7d6ada1c8fe1",
+      "name": "Request Manager Agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699437737049059138dd1705",
+    "name": "Hotel Concierge Knowledge Base"
+  }
+}

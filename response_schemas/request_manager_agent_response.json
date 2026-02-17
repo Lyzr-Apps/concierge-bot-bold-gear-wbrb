@@ -1,0 +1,54 @@
+{
+  "agent_name": "Request Manager Agent",
+  "agent_id": "699437aa80bf7d6ada1c8fe1",
+  "description": "Analyzes and summarizes all logged guest requests (from both pre-arrival and in-stay), categorizes by type, prioritizes by urgency, and presents actionable summaries for hotel staff",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": {
+      "total_requests": "number",
+      "pending_count": "number",
+      "high_priority_count": "number",
+      "categories_breakdown": "string"
+    },
+    "categorized_requests": [
+      {
+        "id": "string",
+        "guest_name": "string",
+        "room_number": "string",
+        "category": "string",
+        "request_description": "string",
+        "priority": "string",
+        "status": "string",
+        "timestamp": "string",
+        "staff_notes": "string"
+      }
+    ],
+    "coordination_flags": "string",
+    "recommended_order": "string"
+  },
+  "example_response": {
+    "summary": {
+      "total_requests": 0,
+      "pending_count": 0,
+      "high_priority_count": 0,
+      "categories_breakdown": "Breakdown by category"
+    },
+    "categorized_requests": [
+      {
+        "id": "Request ID",
+        "guest_name": "Guest name",
+        "room_number": "Room number",
+        "category": "Request category",
+        "request_description": "Description of the request",
+        "priority": "high/medium/low",
+        "status": "pending/in-progress/completed",
+        "timestamp": "Request timestamp",
+        "staff_notes": "Notes for staff"
+      }
+    ],
+    "coordination_flags": "Any inter-department coordination notes",
+    "recommended_order": "Suggested fulfillment sequence"
+  }
+}

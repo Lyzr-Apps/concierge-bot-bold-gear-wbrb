@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Guest / Staff Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "pre_arrival_agent",
+      "type": "Agent",
+      "label": "Pre-Arrival Preferences Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699437c280bf7d6ada1c8fe7",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    {
+      "id": "in_stay_agent",
+      "type": "Agent",
+      "label": "In-Stay Concierge Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699437aa5933318048407f26",
+      "provider": "google",
+      "model": "gemini-2.5-pro"
+    },
+    {
+      "id": "request_manager_agent",
+      "type": "Agent",
+      "label": "Request Manager Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699437aa80bf7d6ada1c8fe1",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "pre_arrival_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "in_stay_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "request_manager_agent"
+    }
+  ]
+}

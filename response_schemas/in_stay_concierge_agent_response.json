@@ -1,0 +1,28 @@
+{
+  "agent_name": "In-Stay Concierge Agent",
+  "agent_id": "699437aa5933318048407f26",
+  "description": "Conversational concierge that handles real-time guest requests during stay \u2014 answers questions about hotel amenities, dining, spa, local attractions, transportation; provides personalized recommendations using hotel knowledge base; logs service requests for staff fulfillment",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "logged_request": {
+      "has_request": "boolean",
+      "category": "string",
+      "description": "string",
+      "priority": "string",
+      "guest_room": "string"
+    }
+  },
+  "example_response": {
+    "message": "The conversational response to the guest",
+    "logged_request": {
+      "has_request": false,
+      "category": "housekeeping/dining/maintenance/transport/spa/special/none",
+      "description": "Description of the request",
+      "priority": "high/medium/low",
+      "guest_room": "Guest room number if mentioned"
+    }
+  }
+}
